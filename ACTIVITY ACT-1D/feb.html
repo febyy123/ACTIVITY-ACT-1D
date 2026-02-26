@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bags & Wallet</title>
+    <link rel="stylesheet" href="">
+ 
+</head>
+<body>
+
+    <canvas id="canvas"></canvas>
+
+    <nav>
+        <div class="logo">Paw's Shop</div>
+        <div class="nav-links">
+            <a href="#" >Home</a>
+            <a href="#">Pet Selection</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+        <div>
+            <input type="text" placeholder="Search"><button style="background-color: rgb(217, 149, 178);">Search</button>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="hero-text">
+            <h1><i><b>Matt's VetShop</b></i></h1>
+            <p>
+               
+            </p>
+            <button class="btn-large">Order Now</button>
+        </div>
+        <div class="hero-img">
+            <img height="250px" src="images/veterinarian-background-vector-color-seamless-pattern-veterinary-clinic-animals-pets-graphic-design-207296324.webp">
+        </div>
+    </section>
+
+    <div class="slider-dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+    </div>
+
+    <script>
+        // --- 3D PARTICLE ENGINE ---
+        // Creates subtle floating "sparks" or "petals" for depth
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function init() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            particles = [];
+            for (let i = 0; i < 40; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 3 + 1,
+                    speedY: Math.random() * 1 + 0.5,
+                    opacity: Math.random() * 0.5 + 0.2
+                });
+            }
+        }
+
+        function draw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                ctx.fillStyle = rgba(255, 190, 51, ${p.opacity});
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+
+                p.y -= p.speedY; // Floating up effect
+                if (p.y < -10) {
+                    p.y = canvas.height + 10;
+                    p.x = Math.random() * canvas.width;
+                }
+            });
+            requestAnimationFrame(draw);
+        }
+
+        window.addEventListener('resize', init);
+        init();
+        draw();
+    </script>
+</body>
+</html>

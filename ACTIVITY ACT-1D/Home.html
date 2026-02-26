@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CLN Bags & Wallets - Home</title>
+    <style>
+        /* Modern Reset */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #fff; }
+
+        /* Navigation Bar */
+        nav { 
+            background-color: #ffffff; 
+            padding: 20px 50px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            border-bottom: 2px solid #db0404; /* CLN Red Accent */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-size: 24px; font-weight: bold; font-style: italic; color: #db0404; text-decoration: none; }
+
+        .nav-links a {
+            color: #333; 
+            margin-left: 25px; 
+            text-decoration: none; 
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: #db0404; }
+
+        /* Hero Section - The "Welcome" Area */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); /* Sample high-quality bag image */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 3px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 20px; font-weight: 300; }
+
+        .shop-btn {
+            background-color: #db0404;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .shop-btn:hover { background-color: #333; transform: scale(1.05); }
+
+        .container { padding: 50px 20px; text-align: center; max-width: 800px; margin: auto; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Home.html" class="logo">CLN</a>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="index.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Welcome to CLN</h1>
+        <p>Effortless Style. Timeless Elegance.</p>
+        <a href="index.html" class="shop-btn">SHOP NEW ARRIVALS</a>
+    </div>
+
+    <div class="container">
+        <h2>Luxury within reach</h2>
+        <p>Explore our curated collection of premium bags and wallets designed for the modern lifestyle. From classic backpacks to elegant clutches, find the perfect piece to complete your look.</p>
+    </div>
+
+</body>
+</html>
